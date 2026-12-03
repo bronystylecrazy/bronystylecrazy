@@ -29,18 +29,18 @@
 
 ### ✨ My GitHub Activity
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Wednesday, December 2nd, 2026, 10:14:41 AM
+Last Updated: Thursday, December 3rd, 2026, 9:49:14 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 [![trophy](https://github-profile-trophy.vercel.app/?username=bronystylecrazy&theme=juicyfresh&no-frame=true&margin-w=10)](https://github.com/ryo-ma/github-profile-trophy)
 [![spent](https://github-readme-stats.vercel.app/api/top-langs/?username=bronystylecrazy&hide_border=true&layout=compact&langs_count=10&exclude_repo=comp426,Redventures-Movie-Quotes&text_color=000&icon_color=fff&bg_color=0,52fa5a,4dfcff,c64dff&theme=graywhite)](https://github-readme-stats.vercel.app)
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [pithings/unkernel](https://github.com/pithings/unkernel)
-2. ⭐ Starred [redis-windows/redis-windows](https://github.com/redis-windows/redis-windows)
-3. ⭐ Starred [amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness)
-4. ⭐ Starred [WeightForge/herdr-agent-org](https://github.com/WeightForge/herdr-agent-org)
-5. ⭐ Starred [volcengine/OpenViking](https://github.com/volcengine/OpenViking)
-6. ⭐ Starred [antithesishq/bombadil](https://github.com/antithesishq/bombadil)
-7. ⭐ Starred [anomalyco/rune](https://github.com/anomalyco/rune)
-8. ⭐ Starred [hangwin/mcp-chrome](https://github.com/hangwin/mcp-chrome)
+1. 🔱 Forked [bronystylecrazy/oxvelte](https://github.com/bronystylecrazy/oxvelte) from [tolgaouz/oxvelte](https://github.com/tolgaouz/oxvelte)
+2. ⭐ Starred [pithings/unkernel](https://github.com/pithings/unkernel)
+3. ⭐ Starred [redis-windows/redis-windows](https://github.com/redis-windows/redis-windows)
+4. ⭐ Starred [amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness)
+5. ⭐ Starred [WeightForge/herdr-agent-org](https://github.com/WeightForge/herdr-agent-org)
+6. ⭐ Starred [volcengine/OpenViking](https://github.com/volcengine/OpenViking)
+7. ⭐ Starred [antithesishq/bombadil](https://github.com/antithesishq/bombadil)
+8. ⭐ Starred [anomalyco/rune](https://github.com/anomalyco/rune)
 <!--RECENT_ACTIVITY:end-->
 
