@@ -29,18 +29,18 @@
 
 ### ✨ My GitHub Activity
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Friday, December 4th, 2026, 10:46:12 AM
+Last Updated: Friday, December 4th, 2026, 8:50:23 PM
 <!--RECENT_ACTIVITY:last_update_end-->
 [![trophy](https://github-profile-trophy.vercel.app/?username=bronystylecrazy&theme=juicyfresh&no-frame=true&margin-w=10)](https://github.com/ryo-ma/github-profile-trophy)
 [![spent](https://github-readme-stats.vercel.app/api/top-langs/?username=bronystylecrazy&hide_border=true&layout=compact&langs_count=10&exclude_repo=comp426,Redventures-Movie-Quotes&text_color=000&icon_color=fff&bg_color=0,52fa5a,4dfcff,c64dff&theme=graywhite)](https://github-readme-stats.vercel.app)
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [laravel/go](https://github.com/laravel/go)
-2. 🔱 Forked [bronystylecrazy/oxvelte](https://github.com/bronystylecrazy/oxvelte) from [tolgaouz/oxvelte](https://github.com/tolgaouz/oxvelte)
-3. ⭐ Starred [pithings/unkernel](https://github.com/pithings/unkernel)
-4. ⭐ Starred [redis-windows/redis-windows](https://github.com/redis-windows/redis-windows)
-5. ⭐ Starred [amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness)
-6. ⭐ Starred [WeightForge/herdr-agent-org](https://github.com/WeightForge/herdr-agent-org)
-7. ⭐ Starred [volcengine/OpenViking](https://github.com/volcengine/OpenViking)
-8. ⭐ Starred [antithesishq/bombadil](https://github.com/antithesishq/bombadil)
+1. ⭐ Starred [nightly-labs/openbot](https://github.com/nightly-labs/openbot)
+2. ⭐ Starred [laravel/go](https://github.com/laravel/go)
+3. 🔱 Forked [bronystylecrazy/oxvelte](https://github.com/bronystylecrazy/oxvelte) from [tolgaouz/oxvelte](https://github.com/tolgaouz/oxvelte)
+4. ⭐ Starred [pithings/unkernel](https://github.com/pithings/unkernel)
+5. ⭐ Starred [redis-windows/redis-windows](https://github.com/redis-windows/redis-windows)
+6. ⭐ Starred [amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness)
+7. ⭐ Starred [WeightForge/herdr-agent-org](https://github.com/WeightForge/herdr-agent-org)
+8. ⭐ Starred [volcengine/OpenViking](https://github.com/volcengine/OpenViking)
 <!--RECENT_ACTIVITY:end-->
 
