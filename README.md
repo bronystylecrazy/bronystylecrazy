@@ -29,18 +29,18 @@
 
 ### ✨ My GitHub Activity
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Monday, December 7th, 2026, 7:49:24 AM
+Last Updated: Monday, December 7th, 2026, 4:16:24 PM
 <!--RECENT_ACTIVITY:last_update_end-->
 [![trophy](https://github-profile-trophy.vercel.app/?username=bronystylecrazy&theme=juicyfresh&no-frame=true&margin-w=10)](https://github.com/ryo-ma/github-profile-trophy)
 [![spent](https://github-readme-stats.vercel.app/api/top-langs/?username=bronystylecrazy&hide_border=true&layout=compact&langs_count=10&exclude_repo=comp426,Redventures-Movie-Quotes&text_color=000&icon_color=fff&bg_color=0,52fa5a,4dfcff,c64dff&theme=graywhite)](https://github-readme-stats.vercel.app)
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [dakimura/guff](https://github.com/dakimura/guff)
-2. ⭐ Starred [fzakaria/tabc](https://github.com/fzakaria/tabc)
-3. ⭐ Starred [thesysdev/openui](https://github.com/thesysdev/openui)
-4. ⭐ Starred [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui)
-5. 💪 Opened PR [#1](undefined) in [bronystylecrazy/oxvelte](https://github.com/bronystylecrazy/oxvelte)
-6. ⭐ Starred [alexgaoth/awesome-reverse-engineered](https://github.com/alexgaoth/awesome-reverse-engineered)
-7. ⭐ Starred [nightly-labs/openbot](https://github.com/nightly-labs/openbot)
-8. ⭐ Starred [laravel/go](https://github.com/laravel/go)
+1. ⭐ Starred [svatostop/anthrax-ai](https://github.com/svatostop/anthrax-ai)
+2. ⭐ Starred [VRonGitHub/RustCord](https://github.com/VRonGitHub/RustCord)
+3. ⭐ Starred [dakimura/guff](https://github.com/dakimura/guff)
+4. ⭐ Starred [fzakaria/tabc](https://github.com/fzakaria/tabc)
+5. ⭐ Starred [thesysdev/openui](https://github.com/thesysdev/openui)
+6. ⭐ Starred [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui)
+7. 💪 Opened PR [#1](undefined) in [bronystylecrazy/oxvelte](https://github.com/bronystylecrazy/oxvelte)
+8. ⭐ Starred [alexgaoth/awesome-reverse-engineered](https://github.com/alexgaoth/awesome-reverse-engineered)
 <!--RECENT_ACTIVITY:end-->
 
