@@ -29,18 +29,18 @@
 
 ### ✨ My GitHub Activity
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Tuesday, December 8th, 2026, 3:23:12 PM
+Last Updated: Wednesday, December 9th, 2026, 3:40:17 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 [![trophy](https://github-profile-trophy.vercel.app/?username=bronystylecrazy&theme=juicyfresh&no-frame=true&margin-w=10)](https://github.com/ryo-ma/github-profile-trophy)
 [![spent](https://github-readme-stats.vercel.app/api/top-langs/?username=bronystylecrazy&hide_border=true&layout=compact&langs_count=10&exclude_repo=comp426,Redventures-Movie-Quotes&text_color=000&icon_color=fff&bg_color=0,52fa5a,4dfcff,c64dff&theme=graywhite)](https://github-readme-stats.vercel.app)
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [svatostop/anthrax-ai](https://github.com/svatostop/anthrax-ai)
-2. ⭐ Starred [VRonGitHub/RustCord](https://github.com/VRonGitHub/RustCord)
-3. ⭐ Starred [dakimura/guff](https://github.com/dakimura/guff)
-4. ⭐ Starred [fzakaria/tabc](https://github.com/fzakaria/tabc)
-5. ⭐ Starred [thesysdev/openui](https://github.com/thesysdev/openui)
-6. ⭐ Starred [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui)
-7. 💪 Opened PR [#1](undefined) in [bronystylecrazy/oxvelte](https://github.com/bronystylecrazy/oxvelte)
-8. ⭐ Starred [alexgaoth/awesome-reverse-engineered](https://github.com/alexgaoth/awesome-reverse-engineered)
+1. ⭐ Starred [tracel-ai/cubek](https://github.com/tracel-ai/cubek)
+2. ⭐ Starred [dtolnay/syn](https://github.com/dtolnay/syn)
+3. ⭐ Starred [svatostop/anthrax-ai](https://github.com/svatostop/anthrax-ai)
+4. ⭐ Starred [VRonGitHub/RustCord](https://github.com/VRonGitHub/RustCord)
+5. ⭐ Starred [dakimura/guff](https://github.com/dakimura/guff)
+6. ⭐ Starred [fzakaria/tabc](https://github.com/fzakaria/tabc)
+7. ⭐ Starred [thesysdev/openui](https://github.com/thesysdev/openui)
+8. ⭐ Starred [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui)
 <!--RECENT_ACTIVITY:end-->
 
