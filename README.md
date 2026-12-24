@@ -29,18 +29,18 @@
 
 ### ✨ My GitHub Activity
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Thursday, December 24th, 2026, 1:56:00 PM
+Last Updated: Thursday, December 24th, 2026, 9:35:18 PM
 <!--RECENT_ACTIVITY:last_update_end-->
 [![trophy](https://github-profile-trophy.vercel.app/?username=bronystylecrazy&theme=juicyfresh&no-frame=true&margin-w=10)](https://github.com/ryo-ma/github-profile-trophy)
 [![spent](https://github-readme-stats.vercel.app/api/top-langs/?username=bronystylecrazy&hide_border=true&layout=compact&langs_count=10&exclude_repo=comp426,Redventures-Movie-Quotes&text_color=000&icon_color=fff&bg_color=0,52fa5a,4dfcff,c64dff&theme=graywhite)](https://github-readme-stats.vercel.app)
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [nix-community/nixos-apple-silicon](https://github.com/nix-community/nixos-apple-silicon)
-2. ⭐ Starred [aardappel/goose](https://github.com/aardappel/goose)
-3. ⭐ Starred [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)
-4. ⭐ Starred [tracel-ai/cubek](https://github.com/tracel-ai/cubek)
-5. ⭐ Starred [dtolnay/syn](https://github.com/dtolnay/syn)
-6. ⭐ Starred [svatostop/anthrax-ai](https://github.com/svatostop/anthrax-ai)
-7. ⭐ Starred [VRonGitHub/RustCord](https://github.com/VRonGitHub/RustCord)
-8. ⭐ Starred [dakimura/guff](https://github.com/dakimura/guff)
+1. ⭐ Starred [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF)
+2. ⭐ Starred [nix-community/nixos-apple-silicon](https://github.com/nix-community/nixos-apple-silicon)
+3. ⭐ Starred [aardappel/goose](https://github.com/aardappel/goose)
+4. ⭐ Starred [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)
+5. ⭐ Starred [tracel-ai/cubek](https://github.com/tracel-ai/cubek)
+6. ⭐ Starred [dtolnay/syn](https://github.com/dtolnay/syn)
+7. ⭐ Starred [svatostop/anthrax-ai](https://github.com/svatostop/anthrax-ai)
+8. ⭐ Starred [VRonGitHub/RustCord](https://github.com/VRonGitHub/RustCord)
 <!--RECENT_ACTIVITY:end-->
 
