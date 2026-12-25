@@ -29,18 +29,18 @@
 
 ### ✨ My GitHub Activity
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Friday, December 25th, 2026, 9:26:48 PM
+Last Updated: Saturday, December 26th, 2026, 2:59:19 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 [![trophy](https://github-profile-trophy.vercel.app/?username=bronystylecrazy&theme=juicyfresh&no-frame=true&margin-w=10)](https://github.com/ryo-ma/github-profile-trophy)
 [![spent](https://github-readme-stats.vercel.app/api/top-langs/?username=bronystylecrazy&hide_border=true&layout=compact&langs_count=10&exclude_repo=comp426,Redventures-Movie-Quotes&text_color=000&icon_color=fff&bg_color=0,52fa5a,4dfcff,c64dff&theme=graywhite)](https://github-readme-stats.vercel.app)
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF)
-2. ⭐ Starred [nix-community/nixos-apple-silicon](https://github.com/nix-community/nixos-apple-silicon)
-3. ⭐ Starred [aardappel/goose](https://github.com/aardappel/goose)
-4. ⭐ Starred [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)
-5. ⭐ Starred [tracel-ai/cubek](https://github.com/tracel-ai/cubek)
-6. ⭐ Starred [dtolnay/syn](https://github.com/dtolnay/syn)
-7. ⭐ Starred [svatostop/anthrax-ai](https://github.com/svatostop/anthrax-ai)
-8. ⭐ Starred [VRonGitHub/RustCord](https://github.com/VRonGitHub/RustCord)
+1. ⭐ Starred [glanceapp/glance](https://github.com/glanceapp/glance)
+2. ⭐ Starred [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF)
+3. ⭐ Starred [nix-community/nixos-apple-silicon](https://github.com/nix-community/nixos-apple-silicon)
+4. ⭐ Starred [aardappel/goose](https://github.com/aardappel/goose)
+5. ⭐ Starred [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)
+6. ⭐ Starred [tracel-ai/cubek](https://github.com/tracel-ai/cubek)
+7. ⭐ Starred [dtolnay/syn](https://github.com/dtolnay/syn)
+8. ⭐ Starred [svatostop/anthrax-ai](https://github.com/svatostop/anthrax-ai)
 <!--RECENT_ACTIVITY:end-->
 
